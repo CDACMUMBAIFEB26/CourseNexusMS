@@ -1,7 +1,7 @@
 package com.coursenexus.controllers;
 
-import com.coursenexus.dto.auth.LoginDto;
-import com.coursenexus.dto.auth.RegisterDto;
+import com.coursenexus.dto.auth.auth.LoginDto;
+import com.coursenexus.dto.auth.auth.RegisterDto;
 import com.coursenexus.services.IAuthService;
 import java.util.Map;
 import org.springframework.http.ResponseEntity;
